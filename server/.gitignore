@@ -1,24 +1,23 @@
-# dependencies
+# Dependencies
 node_modules/
+client/node_modules/
+server/node_modules/
 
-# environment
+# Environment files
 .env
-.env.local
+client/.env
+server/.env
 
-# logs
-logs
+# Build
+dist/
+build/
+
+# Logs
 *.log
 
-# build
-dist
-build
-
-# OS files
+# OS
 .DS_Store
 Thumbs.db
 
 # VS Code
 .vscode/
-
-# npm
-package-lock.json
